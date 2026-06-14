@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftHaul - Premier Nigerian Logistics</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/yourfontawesomekit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>SwiftHaul</h1>
+            <p>Delivering Excellence Across Nigeria</p>
+            <a href="#services" class="btn-primary">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-truck"></i>
+                <h3>Freight Transport</h3>
+                <p>Reliable and timely delivery of goods across all states.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-warehouse"></i>
+                <h3>Warehousing</h3>
+                <p>Secure storage solutions with inventory management.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Express Delivery</h3>
+                <p>Same-day and next-day delivery for urgent shipments.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Supply Chain Management</h3>
+                <p>End-to-end logistics optimization for businesses.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section pricing">
+        <h2 class="section-title">Transparent Pricing</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Basic</h3>
+                <p class="price">₦5,000</p>
+                <p class="period">per shipment</p>
+                <ul>
+                    <li>Up to 50kg</li>
+                    <li>Standard delivery (3-5 days)</li>
+                    <li>Tracking included</li>
+                </ul>
+                <a href="#contact" class="btn-secondary">Get Quote</a>
+            </div>
+            <div class="pricing-card featured">
+                <h3>Standard</h3>
+                <p class="price">₦12,000</p>
+                <p class="period">per shipment</p>
+                <ul>
+                    <li>Up to 200kg</li>
+                    <li>Express delivery (1-2 days)</li>
+                    <li>Priority support</li>
+                    <li>Insurance coverage</li>
+                </ul>
+                <a href="#contact" class="btn-primary">Get Quote</a>
+            </div>
+            <div class="pricing-card">
+                <h3>Premium</h3>
+                <p class="price">₦25,000</p>
+                <p class="period">per shipment</p>
+                <ul>
+                    <li>Up to 500kg</li>
+                    <li>Same-day delivery</li>
+                    <li>Dedicated account manager</li>
+                    <li>Full insurance</li>
+                    <li>Customs clearance</li>
+                </ul>
+                <a href="#contact" class="btn-secondary">Get Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="section contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+                <p><i class="fas fa-phone"></i> +234 1 234 5678</p>
+                <p><i class="fas fa-envelope"></i> info@swifthaul.ng</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                </div>
+                <div class="form-group">
+                    <select id="service" name="service" required>
+                        <option value="">Select Service</option>
+                        <option value="freight">Freight Transport</option>
+                        <option value="warehousing">Warehousing</option>
+                        <option value="express">Express Delivery</option>
+                        <option value="supplychain">Supply Chain Management</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; <span id="year"></span> SwiftHaul. All Rights Reserved.</p>
+            <p>Professional Logistics Solutions Across Nigeria</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
